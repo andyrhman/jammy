@@ -1,0 +1,19 @@
+{
+  "hotkey": {
+    "combo": "ctrl+alt+o"
+  },
+  "devices": [
+    {
+      "id": "{0.0.0.00000000}.{1b1f3dc7-91b0-4c83-8e69-f44cc8c86333}",
+      "name": "Speakers (2- USB PnP Audio Device)"
+    },
+    {
+      "id": "{0.0.0.00000000}.{1e01aa4f-a94b-4eb3-88b6-4eb6d8561a5e}",
+      "name": "Headphones (High Definition Audio Device)"
+    }
+  ],
+  "notifications": true,
+  "minimize_to_tray": true,
+  "start_with_windows": true,
+  "titlebar_theme": "system"
+}
